@@ -1,0 +1,22 @@
+{
+  "dolar": {
+    "codigo": "dolar",
+    "nombre": "Dólar observado",
+    "unidad_medida": "Pesos",
+    "fecha": "2026-02-13T00:00:00.000Z",
+    "valor": 820.5,
+    "serie": [
+      {"fecha":"2026-02-13T00:00:00.000Z","valor":820.5},
+      {"fecha":"2026-02-12T00:00:00.000Z","valor":818.2}
+      // ... más objetos hasta 10 o más
+    ]
+  },
+  "euro": {
+    "codigo":"euro",
+    "nombre":"Euro",
+    "unidad_medida":"Pesos",
+    "fecha":"2026-02-13T00:00:00.000Z",
+    "valor":900.1,
+    "serie":[ /* ... */ ]
+  }
+}
